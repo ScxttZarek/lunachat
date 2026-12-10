@@ -6,7 +6,7 @@
 
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![PWA](https://img.shields.io/badge/PWA-F97316?style=for-the-badge) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
 
-[Portfólio de OHenrique](https://github.com/ScxttZarek)
+[Portfólio de ScxttZarek](https://github.com/ScxttZarek)
 
 </div>
 
@@ -35,4 +35,4 @@ Cópia organizada da pasta [lunachat](https://github.com/ScxttZarek/ScxttZarek/t
 
 ---
 
-Projeto de OHenrique / ScxttZarek.
+Projeto de ScxttZarek.
